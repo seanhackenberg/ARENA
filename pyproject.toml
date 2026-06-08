@@ -1,3 +1,6 @@
+[tool.uv]
+index-strategy = "unsafe-best-match"
+
 [tool.ruff]
 line-length = 100
 
